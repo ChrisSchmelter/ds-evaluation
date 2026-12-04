@@ -1,0 +1,27 @@
+{
+  "radius": {
+    "$type": "dimension",
+    "none": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.foundry.figma": {
+          "name": "!-usa/radius/none"
+        }
+      }
+    },
+    "pill": {
+      "$value": {
+        "value": 99,
+        "unit": "rem"
+      },
+      "$extensions": {
+        "com.foundry.figma": {
+          "name": "!-usa/radius/pill"
+        }
+      }
+    }
+  }
+}
