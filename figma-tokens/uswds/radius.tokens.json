@@ -8,7 +8,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/radius/none"
+          "name": "!-usa/radius/none",
+          "variableId": "VariableID:519:2364"
         }
       }
     },
@@ -19,7 +20,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/radius/pill"
+          "name": "!-usa/radius/pill",
+          "variableId": "VariableID:351:5517"
         }
       }
     }
