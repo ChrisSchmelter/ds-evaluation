@@ -53,11 +53,11 @@ The plugin reads from GitHub, not from your computer. Commit and push the regene
 
 ### 1. Put the token files on GitHub
 
-The plugin reads `figma-tokens/uswds/` from a branch on GitHub. Push a branch with this folder (for example `figma-tokens-uswds`) to `amazingrando/ds-evaluation`, or merge it into `main`.
+The plugin reads `figma-tokens/uswds/` from a branch on GitHub. Currently it's on the `figma-tokens-uswds` branch of [ChrisSchmelter/ds-evaluation](https://github.com/ChrisSchmelter/ds-evaluation/tree/figma-tokens-uswds/figma-tokens), a fork of `amazingrando/ds-evaluation`. If you don't have write access to a repo, GitHub Desktop offers to fork it when you click **Publish branch**.
 
 ### 2. Make a read-only GitHub token
 
-`ds-evaluation` is public, so a read-only token from your own account is enough:
+The repo is public, so a read-only token from your own account is enough:
 
 1. Go to GitHub → avatar → Settings → Developer settings → Personal access tokens → Fine-grained tokens → **Generate new token**.
 2. Name: `Figma tokens plugin (USWDS test)`. Expiration: 30 days.
@@ -77,9 +77,9 @@ Open **USWDS Design Kit (Sparkbox Testing)**, run **Plugins → Development → 
 | Setting | Value |
 | --- | --- |
 | GitHub token | the token from step 2 |
-| Owner | `amazingrando` |
+| Owner | `ChrisSchmelter` (whoever owns the repo the branch is on) |
 | Repository | `ds-evaluation` |
-| Branch | the branch from step 1 (e.g. `figma-tokens-uswds`) |
+| Branch | `figma-tokens-uswds` |
 | Token folder | `figma-tokens/uswds` |
 
 Click **Save**. Skip **Test connection**: it reports an error for a read-only token, because it also checks the write access Push needs. Pull works without write access.
