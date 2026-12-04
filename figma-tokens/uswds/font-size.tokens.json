@@ -1,5 +1,6 @@
 {
   "font-size": {
+    "$type": "dimension",
     "1": {
       "$value": {
         "value": 12,
@@ -220,7 +221,6 @@
         }
       }
     },
-    "$type": "dimension",
     "micro": {
       "$value": {
         "value": 10,

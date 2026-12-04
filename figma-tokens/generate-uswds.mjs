@@ -138,8 +138,49 @@ const resolver = {
   },
 };
 
+// Keep the Figma variable IDs the plugin's Push writes back, so regenerating doesn't unlink them.
+function keepVariableIds(doc, old) {
+  if (!doc || !old || typeof doc !== 'object' || typeof old !== 'object') return;
+  if ('$value' in doc) {
+    const id = old.$extensions?.['com.foundry.figma']?.variableId;
+    if (id) doc.$extensions['com.foundry.figma'].variableId = id;
+    return;
+  }
+  for (const k of Object.keys(doc)) if (!k.startsWith('$')) keepVariableIds(doc[k], old[k]);
+}
+for (const [name, doc] of Object.entries(files)) {
+  try { keepVariableIds(doc, JSON.parse(readFileSync(join(out, name), 'utf8'))); } catch { /* first run */ }
+}
+
+// The plugin's canonical JSON (src/vendor/serialize.mjs), so Push diffs only show real changes.
+const DOLLAR_ORDER = ['$value', '$type', '$description', '$deprecated', '$extends', '$extensions', '$ref'];
+const INT = /^\d+$/;
+function orderedKeys(obj) {
+  const keys = Object.keys(obj);
+  const dollar = DOLLAR_ORDER.filter((k) => k in obj)
+    .concat(keys.filter((k) => k.startsWith('$') && k !== '$root' && !DOLLAR_ORDER.includes(k)));
+  const root = '$root' in obj ? ['$root'] : [];
+  const ints = keys.filter((k) => INT.test(k)).sort((a, b) => Number(a) - Number(b) || (a < b ? -1 : a > b ? 1 : 0));
+  const rest = keys.filter((k) => !k.startsWith('$') && !INT.test(k));
+  return [...dollar, ...root, ...ints, ...rest];
+}
+function serialize(value, indent = '') {
+  const next = indent + '  ';
+  if (Array.isArray(value)) {
+    if (!value.length) return '[]';
+    if (value.every((v) => v === null || typeof v !== 'object')) return `[${value.map((v) => JSON.stringify(v)).join(', ')}]`;
+    return `[\n${value.map((v) => next + serialize(v, next)).join(',\n')}\n${indent}]`;
+  }
+  if (value && typeof value === 'object') {
+    const keys = orderedKeys(value);
+    if (!keys.length) return '{}';
+    return `{\n${keys.map((k) => `${next}${JSON.stringify(k)}: ${serialize(value[k], next)}`).join(',\n')}\n${indent}}`;
+  }
+  return JSON.stringify(value);
+}
+
 mkdirSync(out, { recursive: true });
-const write = (name, data) => writeFileSync(join(out, name), JSON.stringify(data, null, 2) + '\n');
+const write = (name, data) => writeFileSync(join(out, name), serialize(data) + '\n');
 write('foundry.resolver.json', resolver);
 for (const [name, doc] of Object.entries(files)) write(name, doc);
 

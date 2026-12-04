@@ -1,5 +1,6 @@
 {
   "spacing": {
+    "$type": "dimension",
     "0": {
       "$value": {
         "value": 0,
@@ -52,6 +53,17 @@
       "$extensions": {
         "com.foundry.figma": {
           "name": "!-usa/spacing/4"
+        }
+      }
+    },
+    "05": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.foundry.figma": {
+          "name": "!-usa/spacing/05"
         }
       }
     },
@@ -154,7 +166,6 @@
         }
       }
     },
-    "$type": "dimension",
     "1px": {
       "$value": {
         "value": 1,
@@ -174,17 +185,6 @@
       "$extensions": {
         "com.foundry.figma": {
           "name": "!-usa/spacing/2px"
-        }
-      }
-    },
-    "05": {
-      "$value": {
-        "value": 4,
-        "unit": "px"
-      },
-      "$extensions": {
-        "com.foundry.figma": {
-          "name": "!-usa/spacing/05"
         }
       }
     },
