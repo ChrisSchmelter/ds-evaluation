@@ -8,7 +8,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/0"
+          "name": "!-usa/spacing/0",
+          "variableId": "VariableID:341:1409"
         }
       }
     },
@@ -19,7 +20,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/1"
+          "name": "!-usa/spacing/1",
+          "variableId": "VariableID:341:1413"
         }
       }
     },
@@ -30,7 +32,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/2"
+          "name": "!-usa/spacing/2",
+          "variableId": "VariableID:341:1415"
         }
       }
     },
@@ -41,7 +44,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/3"
+          "name": "!-usa/spacing/3",
+          "variableId": "VariableID:341:1417"
         }
       }
     },
@@ -52,7 +56,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/4"
+          "name": "!-usa/spacing/4",
+          "variableId": "VariableID:341:1418"
         }
       }
     },
@@ -63,7 +68,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/05"
+          "name": "!-usa/spacing/05",
+          "variableId": "VariableID:341:1412"
         }
       }
     },
@@ -74,7 +80,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/5"
+          "name": "!-usa/spacing/5",
+          "variableId": "VariableID:341:1419"
         }
       }
     },
@@ -85,7 +92,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/6"
+          "name": "!-usa/spacing/6",
+          "variableId": "VariableID:341:1420"
         }
       }
     },
@@ -96,7 +104,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/7"
+          "name": "!-usa/spacing/7",
+          "variableId": "VariableID:341:1421"
         }
       }
     },
@@ -107,7 +116,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/8"
+          "name": "!-usa/spacing/8",
+          "variableId": "VariableID:341:1422"
         }
       }
     },
@@ -118,7 +128,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/9"
+          "name": "!-usa/spacing/9",
+          "variableId": "VariableID:341:1423"
         }
       }
     },
@@ -129,7 +140,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/10"
+          "name": "!-usa/spacing/10",
+          "variableId": "VariableID:341:1424"
         }
       }
     },
@@ -140,7 +152,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/15"
+          "name": "!-usa/spacing/15",
+          "variableId": "VariableID:341:1425"
         }
       }
     },
@@ -151,7 +164,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/105"
+          "name": "!-usa/spacing/105",
+          "variableId": "VariableID:341:1414"
         }
       }
     },
@@ -162,7 +176,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/205"
+          "name": "!-usa/spacing/205",
+          "variableId": "VariableID:341:1416"
         }
       }
     },
@@ -173,7 +188,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/1px"
+          "name": "!-usa/spacing/1px",
+          "variableId": "VariableID:341:1410"
         }
       }
     },
@@ -184,7 +200,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/2px"
+          "name": "!-usa/spacing/2px",
+          "variableId": "VariableID:341:1411"
         }
       }
     },
@@ -195,7 +212,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/card"
+          "name": "!-usa/spacing/card",
+          "variableId": "VariableID:341:1426"
         }
       }
     },
@@ -206,7 +224,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/card-lg"
+          "name": "!-usa/spacing/card-lg",
+          "variableId": "VariableID:341:1427"
         }
       }
     },
@@ -217,7 +236,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/mobile"
+          "name": "!-usa/spacing/mobile",
+          "variableId": "VariableID:341:1428"
         }
       }
     },
@@ -228,7 +248,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/mobile-lg"
+          "name": "!-usa/spacing/mobile-lg",
+          "variableId": "VariableID:341:1429"
         }
       }
     },
@@ -239,7 +260,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/tablet"
+          "name": "!-usa/spacing/tablet",
+          "variableId": "VariableID:341:1430"
         }
       }
     },
@@ -250,7 +272,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/tablet-lg"
+          "name": "!-usa/spacing/tablet-lg",
+          "variableId": "VariableID:341:1431"
         }
       }
     },
@@ -261,7 +284,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/desktop"
+          "name": "!-usa/spacing/desktop",
+          "variableId": "VariableID:341:1432"
         }
       }
     },
@@ -272,7 +296,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/desktop-lg"
+          "name": "!-usa/spacing/desktop-lg",
+          "variableId": "VariableID:341:1433"
         }
       }
     },
@@ -283,7 +308,30 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/spacing/widescreen"
+          "name": "!-usa/spacing/widescreen",
+          "variableId": "VariableID:341:1434"
+        }
+      }
+    }
+  },
+  "!-usa": {
+    "spacing": {
+      "touch-minimum": {
+        "$value": "{spacing.6}",
+        "$type": "dimension",
+        "$extensions": {
+          "com.foundry.figma": {
+            "variableId": "VariableID:341:1435"
+          }
+        }
+      },
+      "pointer-minimum": {
+        "$value": "{spacing.3}",
+        "$type": "dimension",
+        "$extensions": {
+          "com.foundry.figma": {
+            "variableId": "VariableID:341:1436"
+          }
         }
       }
     }

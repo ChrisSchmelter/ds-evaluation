@@ -8,7 +8,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/1"
+          "name": "!-usa/font-size/1",
+          "variableId": "VariableID:346:3159"
         }
       }
     },
@@ -19,7 +20,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/2"
+          "name": "!-usa/font-size/2",
+          "variableId": "VariableID:346:3160"
         }
       }
     },
@@ -30,7 +32,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/3"
+          "name": "!-usa/font-size/3",
+          "variableId": "VariableID:346:3161"
         }
       }
     },
@@ -41,7 +44,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/4"
+          "name": "!-usa/font-size/4",
+          "variableId": "VariableID:346:3162"
         }
       }
     },
@@ -52,7 +56,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/5"
+          "name": "!-usa/font-size/5",
+          "variableId": "VariableID:346:3163"
         }
       }
     },
@@ -63,7 +68,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/6"
+          "name": "!-usa/font-size/6",
+          "variableId": "VariableID:346:3164"
         }
       }
     },
@@ -74,7 +80,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/7"
+          "name": "!-usa/font-size/7",
+          "variableId": "VariableID:346:3165"
         }
       }
     },
@@ -85,7 +92,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/8"
+          "name": "!-usa/font-size/8",
+          "variableId": "VariableID:346:3166"
         }
       }
     },
@@ -96,7 +104,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/9"
+          "name": "!-usa/font-size/9",
+          "variableId": "VariableID:346:3167"
         }
       }
     },
@@ -107,7 +116,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/10"
+          "name": "!-usa/font-size/10",
+          "variableId": "VariableID:346:3168"
         }
       }
     },
@@ -118,7 +128,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/11"
+          "name": "!-usa/font-size/11",
+          "variableId": "VariableID:346:3169"
         }
       }
     },
@@ -129,7 +140,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/12"
+          "name": "!-usa/font-size/12",
+          "variableId": "VariableID:346:3170"
         }
       }
     },
@@ -140,7 +152,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/13"
+          "name": "!-usa/font-size/13",
+          "variableId": "VariableID:346:3171"
         }
       }
     },
@@ -151,7 +164,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/14"
+          "name": "!-usa/font-size/14",
+          "variableId": "VariableID:346:3172"
         }
       }
     },
@@ -162,7 +176,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/15"
+          "name": "!-usa/font-size/15",
+          "variableId": "VariableID:346:3173"
         }
       }
     },
@@ -173,7 +188,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/16"
+          "name": "!-usa/font-size/16",
+          "variableId": "VariableID:346:3174"
         }
       }
     },
@@ -184,7 +200,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/17"
+          "name": "!-usa/font-size/17",
+          "variableId": "VariableID:346:3175"
         }
       }
     },
@@ -195,7 +212,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/18"
+          "name": "!-usa/font-size/18",
+          "variableId": "VariableID:346:3176"
         }
       }
     },
@@ -206,7 +224,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/19"
+          "name": "!-usa/font-size/19",
+          "variableId": "VariableID:346:3177"
         }
       }
     },
@@ -217,7 +236,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/20"
+          "name": "!-usa/font-size/20",
+          "variableId": "VariableID:346:3178"
         }
       }
     },
@@ -228,7 +248,8 @@
       },
       "$extensions": {
         "com.foundry.figma": {
-          "name": "!-usa/font-size/micro"
+          "name": "!-usa/font-size/micro",
+          "variableId": "VariableID:346:3158"
         }
       }
     }
